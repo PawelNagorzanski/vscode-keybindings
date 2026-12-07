@@ -117,6 +117,11 @@
   {
     "key": "ctrl+b",
     "command": "workbench.action.toggleSidebarVisibility"
+  },
+  {
+    "key": "ctrl+enter",
+    "command": "editor.action.insertLineAfter",
+    "when": "editorTextFocus && !editorReadonly"
   }
   // Ctrl + PageDown / PageUp – przejście do następnej / poprzedniej karty.
 
